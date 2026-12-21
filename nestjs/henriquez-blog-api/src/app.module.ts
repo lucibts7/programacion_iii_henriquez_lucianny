@@ -7,6 +7,8 @@ import { UsersModule } from './users/users.module';
 import { CategoriesModule } from './categories/categories.module';
 import { PostsModule } from './posts/posts.module';
 import { AuthModule } from './auth/auth.module';
+import { VehiclesModule } from './vehicles/vehicles.module';
+import { ParkingRecordsModule } from './parking-records/parking-records.module';
 
 @Module({
   imports: [
@@ -32,6 +34,8 @@ import { AuthModule } from './auth/auth.module';
     CategoriesModule,
     PostsModule,
     AuthModule,
+    VehiclesModule,
+    ParkingRecordsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
